@@ -6,6 +6,8 @@ For CurseForge support, you will need to ensure that all the necessary variables
 
 As Patreon authentication is generally defined in the global `$GRADLE_HOME/gradle.properties`, you can disable Patreon integration by defining `patreon_disabled=true`.
 
+See [[build.gradle]] for the example build file.
+
 ```groovy
 registrate_version=MC1.16.5-1.0.4
 noobutil_version=1.16.4-0.0.8.67
